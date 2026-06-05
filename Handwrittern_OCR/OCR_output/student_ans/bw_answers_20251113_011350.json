@@ -1,0 +1,17 @@
+{
+  "Name": "bw",
+  "Answers": [
+    {
+      "Qn": "Q1",
+      "Ans": "(a) (1) Subject-Driented -Data warehouse Ts organized around major subjects, Suchas Customer, product, Sales. ()Integrated-Data warehouse is constructed by integratiug multiple hetero geneous data sources. T VTherin  h  n than that of operational systems. (4) Non-Volatile -Operational update of data does not ocur in the data warehouse environment."
+    },
+    {
+      "Qn": "4",
+      "Ans": "(b) Some task-relevant data from a data warehouse are Selected for data mining."
+    },
+    {
+      "Qn": "Q2",
+      "Ans": "(b) ( Query and reporting tools (3) Application development tools (3) Data mining tools (4) OLAP tools"
+    }
+  ]
+}

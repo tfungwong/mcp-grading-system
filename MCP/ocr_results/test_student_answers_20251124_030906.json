@@ -1,0 +1,13 @@
+{
+  "Name": "test_student",
+  "Answers": [
+    {
+      "Qn": "Q1",
+      "Ans": "(a) (1) Subjelt-Driented -Data warehouse Ts organized around maTor subjects, Suchas Customer, product, Sales. ? ()Integrated-Data warehouse is constructed by Tntegrating multiple, hetero geneous data sources. (3) Time Variant - The time horizon for the data warenouse is STgnificartly longer than that of operational systems. (4) Non-Volatile -Operational update of data does wot ocur in the data warehouse environment. * b  Som selevn dtfom aat re re seletdo in (The patterns discovered hrough data mining re then evalated to reate knowledge."
+    },
+    {
+      "Qn": "Q2",
+      "Ans": "(a) (1) Data to be mined () Knowledge to be mined (3) Techniques utilized (4) Applications adapted (b) ( Query and reporting tols (3) Aplication development tools (3) Data mining tools (4) OLAP tools —"
+    }
+  ]
+}

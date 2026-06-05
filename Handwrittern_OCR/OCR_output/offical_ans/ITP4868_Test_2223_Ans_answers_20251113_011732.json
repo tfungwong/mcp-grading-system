@@ -1,0 +1,53 @@
+{
+  "exam_id": "ITP4868_Test_2223_Ans",
+  "type": "official_answer",
+  "pdf_source": "C:\\Users\\tfung\\OneDrive\\Desktop\\FYP_self\\input\\ans\\ITP4868 Test_2223_Ans.pdf",
+  "total_pages": 3,
+  "questions": [
+    {
+      "question_number": "Q1",
+      "answer_text": "(a) Subject-Oriented  Data warehouse is organized around major ↑ subjects, such as customer, product, sales. Integrated  Data warehouse is constructed by integrating multiple, L heterogeneous data sources. Time Variant  The time horizon for the data warehouse is I significantly longer than that of operational systems. Non-Volatile  Operational update of data does not occur in the data warehouse environment. (Any two of the above, 2 marks each) (q) Some task-relevant data from a data warehouse are selected for data ✓ mining. The patterns discovered through data mining are then evaluated to create knowledge. (2 marks each) Identify Business Process: Why 4",
+      "total_marks": 8,
+      "sub_marks": [
+        4,
+        4,
+        7
+      ]
+    },
+    {
+      "question_number": "Q2",
+      "answer_text": "(a) ✓ Data to be mined ✓ Knowledge to be mined Techniques utilized ✓ ✓ Applications adapted (1 mark each) (q) Query and reporting tools ✓ Application development tools ✓ ✓ Data mining tools OLAP tools (1 mark each) Identify Grain (level of detail): How Much",
+      "total_marks": 8,
+      "sub_marks": [
+        4,
+        4
+      ]
+    },
+    {
+      "question_number": "Q3",
+      "answer_text": "(a) Conceptual model defines WHAT the system contains. ✓ Logical model defines HOW the system should be implemented ✓ regardless of the DBMS. (2 marks each) (q) Identify Dimensions: 3 Ws",
+      "total_marks": null,
+      "sub_marks": [
+        4
+      ]
+    },
+    {
+      "question_number": "Q4",
+      "answer_text": "Identify Facts: What (1 mark each) (a) OLAP is based on a multidimensional data model which views data in the form of a data cube. (q) √ OLAP is a platform for all type of business includes planning, budgeting, reporting, and analysis. Information and calculations are consistent in an OLAP cube. This is L a crucial benefit. Quickly create and analyze \"What if\" scenarios. ✓ Easily search OLAP database for broad or specific terms. ✓ OLAP provides the building blocks for business modeling tools, Data ✓ mining tools, performance reporting tools. (Any three of the above, 2 marks each) Total 8",
+      "total_marks": 8,
+      "sub_marks": [
+        2,
+        6
+      ]
+    },
+    {
+      "question_number": "Q5",
+      "answer_text": "(a) Word-level ambiguity ✓ \"design\" can be a noun or a verb (Ambiguous POS) Syntactic ambiguity L \"A man saw a boy with a telescope.\" (PP Attachment) Anaphora resolution I \"John persuaded Bill to buy a TV for himself.\" Presupposition L \"He has quit smoking.\" implies that he smoked before. (Any two of the above, 2 marks each) (q) ✓ RNN: Recurrent Neural Networks are variants of regular feedforward fully-connected neural networks having memory in their models. √ LSTM: Long Short-Term Memory networks are a modified version of RNNs, which makes it easier to remember past data in memory. Attention Mechanism: The paper 'Attention Is All You Need' 2 published by Google Brain and Google Research presented techniques for mass parallel computing on Google TPU hardware. Transformer: It is based on an attention mechanism through an L encoder and decoder. It uses this mechanism to encode information in its word vector about the relevant context of a given word. BERT model: Bidirectional Encoder Representations from L Transformers (BERT) can be used for a variety of tasks by fine-tuning the pretrained model. Transformer-XL: In Jan. 2019, Google Brain and Carnegie Mellon I University came out with a model that solved some of the shortcomings of BERT and Transformer approaches with an architecture called Transformer-XL. Compressive Transformers: In Nov. 2019, Google's DeepMind I proposed a long-range memory model called the Compressive Transformer. (Any two of the above, 2 marks each)",
+      "total_marks": 8,
+      "sub_marks": [
+        4,
+        4
+      ]
+    }
+  ]
+}

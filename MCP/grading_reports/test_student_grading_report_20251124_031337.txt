@@ -1,0 +1,49 @@
+================================================================================
+Automated Grading Report
+================================================================================
+
+Student: test_student
+Exam: ITP4868_Test_2223_Ans
+AI Model: deepseek-r1:14b
+Grading Mode: ocr_tolerant
+
+================================================================================
+
+Total Score: 15.0/16.0 (93.8%)
+
+================================================================================
+
+Question: Q1
+Score: 8.0/8.0
+
+Student Answer:
+(a) (1) Subjelt-Driented -Data warehouse Ts organized around maTor subjects, Suchas Customer, product, Sales. ? ()Integrated-Data warehouse is constructed by Tntegrating multiple, hetero geneous data sources. (3) Time Variant - The time horizon for the data warenouse is STgnificartly longer than that of operational systems. (4) Non-Volatile -Operational update of data does wot ocur in the data warehouse environment. * b  Som selevn dtfom aat re re seletdo in (The patterns discovered hrough data mining re then evalated to reate knowledge.
+
+Official Answer:
+(a) Subject-Oriented  Data warehouse is organized around major ↑ subjects, such as customer, product, sales. Integrated  Data warehouse is constructed by integrating multiple, L heterogeneous data sources. Time Variant  The time horizon for the data warehouse is I significantly longer than that of operational systems. Non-Volatile  Operational update of data does not occur in the data warehouse environment. (Any two of the above, 2 marks each) (q) Some task-relevant data from a data warehouse are selected for data ✓ mining. The patterns discovered through data mining are then evaluated to create knowledge. (2 marks each) Identify Business Process: Why 4
+
+Feedback:
+The answer correctly identifies all four characteristics of a data warehouse and explains the process of selecting data for mining to create knowledge.
+
+Reasoning:
+The student accurately addresses each characteristic (Subject-Oriented, Integrated, Time Variant, Non-Volatile) despite OCR errors. They also explain the data mining process correctly.
+
+--------------------------------------------------------------------------------
+
+Question: Q2
+Score: 7.0/8.0
+
+Student Answer:
+(a) (1) Data to be mined () Knowledge to be mined (3) Techniques utilized (4) Applications adapted (b) ( Query and reporting tols (3) Aplication development tools (3) Data mining tools (4) OLAP tools —
+
+Official Answer:
+(a) ✓ Data to be mined ✓ Knowledge to be mined Techniques utilized ✓ ✓ Applications adapted (1 mark each) (q) Query and reporting tools ✓ Application development tools ✓ ✓ Data mining tools OLAP tools (1 mark each) Identify Grain (level of detail): How Much
+
+Feedback:
+Most concepts are correctly identified with minor omissions.
+
+Reasoning:
+Part (a) correctly identifies three out of four required elements: knowledge, techniques, and applications. Part (b) correctly lists all four tools despite spelling errors. The grain level question was not addressed.
+
+--------------------------------------------------------------------------------
+

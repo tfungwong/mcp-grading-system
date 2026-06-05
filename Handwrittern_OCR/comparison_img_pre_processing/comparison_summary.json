@@ -1,0 +1,337 @@
+{
+  "pdf": "input_pdfs\\test_student_c.pdf",
+  "methods_tested": 8,
+  "results": [
+    {
+      "method": "Current_Denoising_CLAHE",
+      "status": "success",
+      "text_regions": 29,
+      "questions": 2,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "(a) Customer, product, Sales. ? ()Integrated-Data warehouse is constructed by Tntegrating multiple, hetero geneous data sources. than that of operational systems. environment. * b  Som selevn dtfom aat re re seletdo in (The patterns discovered hrough data mining re then evalated to reate knowledge. (1) Subjelt-Driented -Data warehouse Ts organized around maTor subjects, Suchas (3) Time Variant - The time horizon for the data warenouse is STgnificartly longer (4) Non-Volatile -Operational update of data does wot ocur in the data warehouse",
+          "char_count": 543
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(a) () Knowledge to be mined (1) Data to be mined (3) Techniques utilized (4) Applications adapted (b) ( Query and reporting tols — (3) Aplication development tools (3) Data mining tools (4) OLAP tools",
+          "char_count": 201
+        }
+      ],
+      "total_chars": 744,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.5336173932044138,
+        "keyword_recall": 0.6666666666666666,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.36106194690265486,
+            "keyword_recall": 0.6,
+            "keywords_found": 6,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.7061728395061728,
+            "keyword_recall": 0.75,
+            "keywords_found": 6,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "Morphological",
+      "status": "success",
+      "text_regions": 27,
+      "questions": 2,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "Subjet-Drented - Data warehouse Ts croanized around waTer Subjects, Sulh as Customer, prodult, Sales. ( ntegrated  Data warehause is constructed byintegrating multiple,heterogeneous data sowries. )Te Varn The time horiza o the t wahoue s Siianty ger han that of operatronal Systems. Nen-Volati Operatio pd   dos t in the  aru enivirenment. ( Some tas-relevant dta from a dat arhouse e seletd ordat inn. (The patterns disuvered through dat minng are then evaluated to reate Krowledye.",
+          "char_count": 483
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(a) (1)Data tobe mred (3) Knowledge to be mtined (3) Tecuniques utilized (4) Applications adapted (b) . () Query and reporting trls () Application development tools (④ CLAP tds. (3) Data MinTug toois.",
+          "char_count": 200
+        }
+      ],
+      "total_chars": 683,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.4827056537429444,
+        "keyword_recall": 0.16666666666666666,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.2822429906542056,
+            "keyword_recall": 0.1,
+            "keywords_found": 1,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.6831683168316832,
+            "keyword_recall": 0.25,
+            "keywords_found": 2,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "Over_Sharpen",
+      "status": "success",
+      "text_regions": 28,
+      "questions": 3,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "(a) Customer, product, sales. ? (nD  a ue souries. than that of operational systems. environment. (1) Subjet-Driented - Data warehouse Ts organized around mayor subjects, Suchas (3) Tie Varant -The time horizon for the data warehouse is Stguificantly longer (4) Non-Volatile -Operational update of deata does not ociur in the data warehouse",
+          "char_count": 340
+        },
+        {
+          "Qn": "3",
+          "Ans": "1 Somelvan dfom a arue  etdo in ()The patterns discovered tirough data mining are then evaluated to cveate knowledge.",
+          "char_count": 117
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(a) () Knowledge to be mined [(4) Applications adapted (1) Data tobe mined (3) Techniques utilized (b) ( Query and reporting tools (x) Application development tools (3) Data mining tools (4) OLAP tools",
+          "char_count": 201
+        }
+      ],
+      "total_chars": 658,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.6110991250149826,
+        "keyword_recall": 0.5555555555555556,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.4617044228694714,
+            "keyword_recall": 0.3,
+            "keywords_found": 3,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.7604938271604939,
+            "keyword_recall": 0.875,
+            "keywords_found": 7,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "CLAHE_Only",
+      "status": "success",
+      "text_regions": 28,
+      "questions": 3,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "(a) Customer, product, sales. (1) Subject-Oriented -Data warehouse Ts organized around mator subjects, Suchas",
+          "char_count": 109
+        },
+        {
+          "Qn": "2",
+          "Ans": "() Integrated - Data warehouse is constructed by integratiug multiple, heterogeneous data sources. Time Variant -The time horizon for the data warehouse is Significantly longer than that of operational systems. Non-Volatile -Operational update of data does not ocur in the data warehouse environment. # b  Som elen fom a at e e seleto i.",
+          "char_count": 337
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(b) ( Query and reporting tools (x) Application development tools (3) Data mining tools. (4) OLAP tools",
+          "char_count": 103
+        }
+      ],
+      "total_chars": 549,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.42946665917855403,
+        "keyword_recall": 0.3333333333333333,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.22701149425287356,
+            "keyword_recall": 0.2,
+            "keywords_found": 2,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.6319218241042345,
+            "keyword_recall": 0.5,
+            "keywords_found": 4,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "Bilateral_CLAHE",
+      "status": "success",
+      "text_regions": 29,
+      "questions": 2,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "(a) () Subject-Oriented - Data warehouse Ts crganized around maTor Subjects, Such as Custemer, product, Sales. ()Integrated -Data warehouse is constructed by integratiug multiple, hetero geneous data sources. than that of operational sustems. environment. .. (3) Time Variant - The time hovizon for the data warehouse is Significantly longer (4) Non-Volatile - Operational update of data does mot ocuur in the data warehouse (b) W Some task-relevant data from a data warehouse are selected for data mining. Th pt  ha",
+          "char_count": 516
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(a) (1) Data tobe mined () Knowledge to be mined (3) Techniques utilized (4) Applications adapted (b) ( Query and reporting tools () Application development tools (3) Data mining tools (4) OLAP tools",
+          "char_count": 199
+        }
+      ],
+      "total_chars": 715,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.7902607146311997,
+        "keyword_recall": 0.7222222222222222,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.5929283771532184,
+            "keyword_recall": 0.6,
+            "keywords_found": 6,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.9875930521091811,
+            "keyword_recall": 0.875,
+            "keywords_found": 7,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "Adaptive_Threshold",
+      "status": "success",
+      "text_regions": 28,
+      "questions": 1,
+      "answers": [
+        {
+          "Qn": "Q2",
+          "Ans": "(b) ( Query and reporting tools () Application developimentstools (④) OLAP tools : (3) Data mining tools",
+          "char_count": 104
+        }
+      ],
+      "total_chars": 104,
+      "metrics": {
+        "questions_found": 1,
+        "questions_missing": 1,
+        "avg_similarity": 0.4675324675324675,
+        "keyword_recall": 0.375,
+        "details": {
+          "Q1": {
+            "found": false,
+            "similarity": 0.0,
+            "keyword_recall": 0.0
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.4675324675324675,
+            "keyword_recall": 0.375,
+            "keywords_found": 3,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "Denoising_Only",
+      "status": "success",
+      "text_regions": 29,
+      "questions": 2,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "(a) () Subjelt -Driented -Data warehouse Ts Drganized around maTor subjects, Suchas Customer, product, Sales. ()Integrated- Data warehouse is constructed by Tintegratiug multiple, heterogeneous data sources. than that of operational systems. environment. b Some task-relevant dtfrom a data Warehouse are seleited for data mining. ()The patterns discovered through dat mining are then evaluated to Create knowledge. (3) Time Variant - The time horizon for the data warenouse is STgnificartly longer (4) Non-Volatile -Operational update of data does mot ocur in the data warehouse",
+          "char_count": 578
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(a) () Knowledge to be mined (1) Data tobe mined (3) Techniques utilized (4) Applications adapted (b) ( Query and reporting toos () Application development tools (④) OLAP tools (3) Data mining tools",
+          "char_count": 198
+        }
+      ],
+      "total_chars": 776,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.643503512480516,
+        "keyword_recall": 0.7222222222222222,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.49098712446351933,
+            "keyword_recall": 0.7,
+            "keywords_found": 7,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.7960199004975125,
+            "keyword_recall": 0.75,
+            "keywords_found": 6,
+            "keywords_total": 8
+          }
+        }
+      }
+    },
+    {
+      "method": "Baseline_No_Preprocessing",
+      "status": "success",
+      "text_regions": 26,
+      "questions": 2,
+      "answers": [
+        {
+          "Qn": "Q1",
+          "Ans": "(a) customer, product, sales. ( neD   nen sources. (3 Time Varian The time horizon or the dta waehoe is Snifianty longr than that of operational systems. environment. b  Some task-relevnt datafrom a data warehouse are seleted for date ming. (The pte o d  ho  ko (1) Subjet-Driented -Data warehouse Ts organized around mator subjects, Suchas (4) Non-Volatile - Operational update of data does mot ocur in the data warehouse",
+          "char_count": 422
+        },
+        {
+          "Qn": "Q2",
+          "Ans": "(a) () Knowledge to be mined (④) Applications adapted (1) Data tobe mined (3) Techniques utilized (b) ( Query and reporting tools () Application development tools (3) Data Mining tools (4) OLAP tools",
+          "char_count": 199
+        }
+      ],
+      "total_chars": 621,
+      "metrics": {
+        "questions_found": 2,
+        "questions_missing": 0,
+        "avg_similarity": 0.5238584747200752,
+        "keyword_recall": 0.5555555555555556,
+        "details": {
+          "Q1": {
+            "found": true,
+            "similarity": 0.28344895936570863,
+            "keyword_recall": 0.3,
+            "keywords_found": 3,
+            "keywords_total": 10
+          },
+          "Q2": {
+            "found": true,
+            "similarity": 0.7642679900744417,
+            "keyword_recall": 0.875,
+            "keywords_found": 7,
+            "keywords_total": 8
+          }
+        }
+      }
+    }
+  ]
+}
