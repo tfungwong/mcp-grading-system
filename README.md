@@ -85,20 +85,3 @@ streamlit run web_app_mcp.py
 3. AI grades each question against official answer
 4. Review feedback and adjust scores
 5. Export to Excel grade sheet
-
-## Update History
-
-### 2026-04-10
-- Full MCP grading system implementation
-- Three-tab Streamlit web interface
-- Dual-mode answer parser (Vision LLM + OCR+AI)
-- Multi-model support (Qwen2.5, DeepSeek-R1)
-- Database schema for official answers with sub-part marking
-- Grading cache and batch processing
-- Excel export and PDF annotation
-
-### 2025-11-24
-- [OCR preprocessing comparison](./Handwrittern_OCR/comparison_img_pre_processing) - Analysis of 8 candidate methods
-- LLM agent: DeepSeek-R1:14b via Ollama
-- [First phase sample](./MCP/MCP_first_phase_sample.md) - Complete workflow demonstration
-- Official answers stored in SQLite
